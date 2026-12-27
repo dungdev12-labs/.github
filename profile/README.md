@@ -1,6 +1,6 @@
 # DungDev Labs
 
-A collection of production-style engineering projects built by **Nguyễn Mai Tuấn Dũng (DungDev12)** — focusing on **Backend (Java Spring Boot)**, **Frontend (React)**, and **Self-hosted DevOps Infrastructure (Proxmox, VLAN, WireGuard, Cloudflare Tunnel)**.
+A collection of production-style engineering projects built by **Nguyễn Mai Tuấn Dũng (DungDev12)** — focusing on **Backend (Java Spring Boot, Javascript NestJS)**, **Frontend (React, Vite, TailwindsCSS, React Router, Motion, GSAP, ThreeJS)**, and **Self-hosted DevOps Infrastructure (Proxmox, VLAN, WireGuard, Cloudflare Tunnel)**.
 
 ## Featured Project: Omnichannel Commerce Platform
 - **Storefront:** https://shop.dungdev12.id.vn (React + Vite + Tailwind)
